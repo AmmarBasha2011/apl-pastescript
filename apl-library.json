@@ -1,0 +1,20 @@
+{
+  "name": "pastescript",
+  "package": "PasteScript",
+  "version": "1.0.0",
+  "title": "مكتبة pastescript — مكتبة paste للغة APL للغة APL",
+  "description": "مكتبة paste للغة APL. كلمات عربية للغة APL تلف حزمة paste.",
+  "entry": "pastescript_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PasteScript"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pastescript"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pastescript"
+}
